@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@theme {
+  --color-ink: #0b2e2a;
+  --color-forest: #052e29;
+  --color-forest2: #0c3a35;
+  --color-teal: #0a4a5c;
+  --color-tealdk: #083b4a;
+  --color-mint: #d6e9e3;
+  --color-mint2: #c9e6dc;
+  --color-leaf: #5fcf94;
+  --color-link: #0a7a5a;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body { color: var(--color-ink); background: #fff; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+.h-display { letter-spacing: -0.045em; line-height: 1.02; font-weight: 500; }
+.btn { display:inline-flex; align-items:center; gap:.6rem; border-radius:.55rem; padding:.85rem 1.3rem; font-weight:500; transition:all .2s; cursor:pointer; }
+.btn-teal { background: var(--color-teal); color:#fff; } .btn-teal:hover{ background: var(--color-tealdk); }
+.btn-white { background:#fff; color: var(--color-ink); } .btn-white:hover{ background:#eef6f3; }
+.btn-ghost { background: rgba(255,255,255,.12); color:#e6f4ee; border:1px solid rgba(255,255,255,.18);} .btn-ghost:hover{background:rgba(255,255,255,.2)}
+.field { width:100%; border:1px solid #cfdcd8; border-radius:.55rem; padding:.8rem 1rem; outline:none; background:#fff; }
+.field:focus { border-color: var(--color-teal); box-shadow:0 0 0 3px rgba(10,74,92,.15); }
+.fade-in { animation: fi .6s ease both; } @keyframes fi { from{opacity:0; transform:translateY(12px)} to{opacity:1; transform:none} }
